@@ -121,7 +121,7 @@ A full-stack web application that connects elderly patients and their families w
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adity322&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=7AA2F7&area=true&area_color=BB9AF7&hide_border=true&custom_title=Contributions%20in%20the%20last%20year" alt="Contribution graph" width="95%" />
+<img src="https://raw.githubusercontent.com/Adity322/Adity322/output/github-snake-dark.svg" alt="Contribution snake" width="95%" />
 
 </div>
 
